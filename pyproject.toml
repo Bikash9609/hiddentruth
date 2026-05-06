@@ -1,0 +1,18 @@
+[project]
+name = "hiddentruth"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10.13"
+dependencies = [
+    "chromadb>=1.5.8",
+    "ddgs>=9.14.2",
+    "fastapi>=0.136.1",
+    "llama-index>=0.14.21",
+    "pandas>=2.2.3",
+    "requests>=2.32.3",
+    "scikit-learn>=1.6.1",
+    "streamlit>=1.45.1",
+    "uvicorn>=0.46.0",
+    "watchdog>=6.0.0",
+]
